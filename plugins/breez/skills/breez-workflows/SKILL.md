@@ -1,5 +1,5 @@
 ---
-name: breez-cs-workflows
+name: breez-workflows
 description: "Use for anything about a Breez workflow: running one (a scheduled task or routine whose prompt names it, or someone asking), planning one with a person (setting it up, or changing how it's done), making a new one, and scheduling it."
 ---
 
@@ -15,7 +15,7 @@ There are two ways to work on one: **running it**, in the background, and **plan
 
 ## Running it
 
-Someone's scheduled task or routine names it ("Run the Breez CS workflow <id>"), or someone asks. Often nobody is watching, so a run works from what's written and finishes on its own.
+Someone's scheduled task or routine names it ("Run the Breez workflow <id>"), or someone asks. Often nobody is watching, so a run works from what's written and finishes on its own.
 - **Start from what's written:** its index, its Method, its notes, and its last run's page.
 - **Make its list first.** Before the work, list everything the Method puts in scope, from every system it could come from, so the list is complete rather than what one source shows. The run is done when every item on the list is covered, or its run page says why not.
 - **Splitting the work across helpers:** give each a written scope, keep track of which scopes finished, and before finishing, restart whatever didn't, so that work stopped partway is done rather than reported.

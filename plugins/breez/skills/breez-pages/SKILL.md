@@ -1,5 +1,5 @@
 ---
-name: breez-cs-pages
+name: breez-pages
 description: Use when writing or changing a file in Breez — a record's whiteboard or one of its pages, a report, anything someone (a person or an agent) will open to see where things stand and act. How to make it understood at a glance, trusted in every figure, and acted on from where it sits.
 ---
 

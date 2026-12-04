@@ -3,7 +3,7 @@
   "owner": {
     "name": "Breez"
   },
-  "description": "Breez, the company's shared books, in Claude",
+  "description": "Breez, the company's customers and projects, in Claude",
   "plugins": [
     {
       "name": "breez",
