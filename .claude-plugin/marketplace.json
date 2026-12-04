@@ -8,7 +8,7 @@
     {
       "name": "breez",
       "source": "./plugins/breez",
-      "description": "The company's shared books in Breez: the connector, and how to keep the books with it"
+      "description": "The company's customer records in Breez: the connector, and how to keep them with it"
     }
   ]
 }

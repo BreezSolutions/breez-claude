@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "breez": {
+    "breez-cs": {
       "type": "http",
       "url": "https://breez-emailagent.fly.dev/mcp"
     }

@@ -1,5 +1,5 @@
 ---
-name: breez-pages
+name: breez-cs-pages
 description: Use when writing or changing a file in Breez — a record's whiteboard or one of its pages, a report, anything someone (a person or an agent) will open to see where things stand and act. How to make it understood at a glance, trusted in every figure, and acted on from where it sits.
 ---
 
@@ -20,7 +20,7 @@ A file in the books is read cold, by someone with a question and a few seconds �
 
 ## Make every figure trustworthy
 - Every figure and claim carries a numbered reference where it sits — in the table cell, beside the number, inside the sentence — and the references sit together at the end, like footnotes.
-- A reference says what the source is and when, quotes its words when they matter, and gives the read that opens it (the tool and its arguments, and the kept read it came from), so the next reader re-opens it in one step.
+- A reference says what the source is and when, quotes its words when they matter, and gives the read that opens it (the source's own handle, or the tool and its arguments — never only a read's number, r<n>, which is kept a day), so the next reader re-opens it in one step.
 - Say what you don't know as plainly as what you do: unknown is written as unknown, with what would settle it — never a guess styled as a fact, never a blank that reads as zero. A claim that something is missing or hasn't happened says where you looked.
 - Figures that should agree must agree: a total equals its lines, a summary its detail. If two sources disagree, show both and say which you used.
 
